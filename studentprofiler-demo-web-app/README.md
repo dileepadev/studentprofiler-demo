@@ -65,7 +65,7 @@ studentprofiler-demo-web-app/
 
 ### Prerequisites
 
-- Python 3.8+ (Python 3.10 recommended)
+- Python 3.11 to 3.14 (Python 3.13 recommended)
 - A Google Firebase project with Firestore enabled.
 
 ### Installation

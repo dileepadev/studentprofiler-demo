@@ -3,7 +3,7 @@ import json
 import cv2
 import numpy as np
 from flask import jsonify
-from keras.models import model_from_json
+from keras import Sequential
 import os
 
 # Load the emotion detection model
@@ -12,7 +12,9 @@ emotion_dict = {0: "Angry", 1: "Disgusted", 2: "Fearful",
 json_file = open('models/ferd/fer_model.json', 'r')
 loaded_model_json = json_file.read()
 json_file.close()
-fer_model = model_from_json(loaded_model_json)
+# The model was saved with Keras 2. Keras 3 can't read that file with model_from_json,
+# but it can build the same model from the config inside it.
+fer_model = Sequential.from_config(json.loads(loaded_model_json)["config"])
 if fer_model is None:
     raise ValueError("Failed to load model from JSON")
 
