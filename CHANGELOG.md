@@ -13,6 +13,20 @@ Changes are organized into the following categories:
 
 - Changes for the next release are available in development branches.
 
+## [v0.1.1] - 2027-01-02
+
+Security updates for the web app's Python packages. The app gives the same results as before.
+
+### Changed - v0.1.1
+
+- Update Keras to 3.16.0, Flask to 3.1.3, Werkzeug to 3.1.9, OpenCV to 4.14.0.94 and scikit-learn to 1.9.1, with matching versions of NumPy, pandas, Matplotlib and joblib. The old versions had 24 known security advisories.
+- The web app now needs Python 3.11 or newer.
+
+### Fixed - v0.1.1
+
+- The web app loads its saved emotion model with Keras 3.
+- The checklist links in the pull request template open from a pull request.
+
 ## [v0.1.0] - 2026-12-31
 
 ### Added - v0.1.0
@@ -33,8 +47,10 @@ Changes are organized into the following categories:
 <!-- Unreleased -->
 <!-- v2.0.0 -->
 <!-- v1.1.0 -->
+<!-- v0.1.1 -->
 <!-- v1.0.0 -->
 <!-- v0.0.1 -->
 
 [Unreleased]: https://github.com/dileepadev/studentprofiler-demo/branches
+[v0.1.1]: https://github.com/dileepadev/studentprofiler-demo/releases/tag/v0.1.1
 [v0.1.0]: https://github.com/dileepadev/studentprofiler-demo/releases/tag/v0.1.0
